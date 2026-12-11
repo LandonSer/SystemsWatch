@@ -10,4 +10,8 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
   </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SystemsWatch.Contracts\SystemsWatch.Contracts.csproj" />
+  </ItemGroup>
 </Project>
