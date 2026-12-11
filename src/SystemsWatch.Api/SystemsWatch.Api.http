@@ -1,0 +1,11 @@
+@SystemsWatch.Api_HostAddress = http://localhost:5022
+
+GET {{SystemsWatch.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{SystemsWatch.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

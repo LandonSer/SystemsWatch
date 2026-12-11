@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SystemsWatch.Agent/SystemsWatch.Agent.csproj" />
+    <Project Path="src/SystemsWatch.Api/SystemsWatch.Api.csproj" />
+    <Project Path="src/SystemsWatch.Application/SystemsWatch.Application.csproj" />
+    <Project Path="src/SystemsWatch.Contracts/SystemsWatch.Contracts.csproj" />
+    <Project Path="src/SystemsWatch.Domain/SystemsWatch.Domain.csproj" />
+    <Project Path="src/SystemsWatch.Infrastructure/SystemsWatch.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SystemsWatch.Agent.Tests/SystemsWatch.Agent.Tests.csproj" />
+    <Project Path="tests/SystemsWatch.Api.IntegrationTests/SystemsWatch.Api.IntegrationTests.csproj" />
+    <Project Path="tests/SystemsWatch.Application.Tests/SystemsWatch.Application.Tests.csproj" />
+  </Folder>
+</Solution>
