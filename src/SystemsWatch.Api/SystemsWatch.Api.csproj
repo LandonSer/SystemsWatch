@@ -10,4 +10,10 @@
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="11.0.1" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\SystemsWatch.Infrastructure\SystemsWatch.Infrastructure.csproj" />
+    <ProjectReference Include="..\SystemsWatch.Application\SystemsWatch.Application.csproj" />
+    <ProjectReference Include="..\SystemsWatch.Contracts\SystemsWatch.Contracts.csproj" />
+  </ItemGroup>
+
 </Project>
